@@ -1,0 +1,19 @@
+# Ignore virtual environment
+env/
+venv/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# OS-specific
+.DS_Store
+
+# VS Code settings (optional)
+.vscode/
+
+# Data
+data/
